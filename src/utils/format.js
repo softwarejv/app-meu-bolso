@@ -6,9 +6,9 @@ export function formatCurrency(value) {
 }
 
 export function parseCurrency(value) {
-    return Number(String(value).replace(',', '.'))
+    return Number (String(value).replace(',', '.'))
 }
 
 export function formatDate(value) {
-    return value ? new Date(value).toLocaleDateString('pt-BR') : ''
+    return value ? new Date(value).toLocaleDateString('pt-BR'): ''
 }
